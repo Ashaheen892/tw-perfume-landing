@@ -346,7 +346,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-perfume-landing",
-  name: { ar: "مجموعة العطور", en: "Perfumes" },
+  name: { ar: "مجموعة العطور", en: "Perfume Collection" },
   description: {
     ar: "صفحتا هبوط لمتاجر العطور. النَّدّ تعرض القارورة وطبقات العطر وثباته واختبار اختيار العطر، وأثر تختصر الطريق إلى الحجم والعرض والآراء.",
     en: "Two landing pages for perfume stores. Nadd shows the bottle, its notes, lasting power and a scent finder. Athar goes straight to sizes, the offer and reviews.",
