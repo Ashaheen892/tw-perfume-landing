@@ -5572,17 +5572,19 @@
         {
             "id": "f4e61539-8280-4c2a-96f3-9c4f9263d722",
             "path": "templates.nadd",
-            "category_id": "",
+            "category_id": null,
             "primary_color": "#6b3a7a",
-            "thumbnail": "",
+            "thumbnail": "templates-thumbs/f4e61539-8280-4c2a-96f3-9c4f9263d722.jpg",
+            "public_preview_url": null,
             "is_default": true
         },
         {
             "id": "ce2765dc-4483-4f3b-8810-d972bc23e2f8",
             "path": "templates.athar",
-            "category_id": "",
+            "category_id": null,
             "primary_color": "#b8893e",
-            "thumbnail": "",
+            "thumbnail": null,
+            "public_preview_url": null,
             "is_default": false
         }
     ]
