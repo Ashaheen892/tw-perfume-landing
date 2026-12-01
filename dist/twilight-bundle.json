@@ -13,7 +13,7 @@
         "url": "https://saji-tech.com/"
     },
     "author_email": "sajispprt@gmail.com",
-    "support_url": "https://github.com/Ashaheen892/tw-perfume-landing",
+    "support_url": "https://saji-tech.com/",
     "repository": "https://github.com/Ashaheen892/tw-perfume-landing",
     "features": [
         "landing-page-templates"
@@ -5572,17 +5572,19 @@
         {
             "id": "f4e61539-8280-4c2a-96f3-9c4f9263d722",
             "path": "templates.nadd",
-            "category_id": "",
+            "category_id": 665151403,
             "primary_color": "#6b3a7a",
-            "thumbnail": "",
+            "thumbnail": "templates-thumbs/f4e61539-8280-4c2a-96f3-9c4f9263d722.jpg",
+            "public_preview_url": "https://salla.design/preview/s/mzmoijwq739e/nadd",
             "is_default": true
         },
         {
             "id": "ce2765dc-4483-4f3b-8810-d972bc23e2f8",
             "path": "templates.athar",
-            "category_id": "",
+            "category_id": 665151403,
             "primary_color": "#b8893e",
-            "thumbnail": "",
+            "thumbnail": "templates-thumbs/ce2765dc-4483-4f3b-8810-d972bc23e2f8.jpg",
+            "public_preview_url": "https://salla.design/preview/s/mzmoijwq739e/athar",
             "is_default": false
         }
     ]
