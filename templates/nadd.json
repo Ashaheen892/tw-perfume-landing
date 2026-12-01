@@ -610,6 +610,245 @@
       "image": ""
     },
     {
+      "title": "قطرة العرض",
+      "icon": "sicon-star",
+      "name": "scent-veil",
+      "props": {
+        "min-height": "0"
+      },
+      "fields": [
+        {
+          "id": "show",
+          "type": "boolean",
+          "format": "switch",
+          "label": "إظهار نافذة العرض",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "تظهر فوق الصفحة، والقطرة تبقى لإعادة فتحها.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "delay",
+          "type": "string",
+          "format": "text",
+          "label": "بعد كم ثانية",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": false,
+          "required": false,
+          "description": "رقم. صفر يعني فور فتح الصفحة.",
+          "minLength": 0,
+          "maxLength": 180,
+          "value": "4"
+        },
+        {
+          "id": "once",
+          "type": "boolean",
+          "format": "switch",
+          "label": "مرة واحدة في الزيارة",
+          "icon": "sicon-toggle-off",
+          "required": false,
+          "description": "إذا أغلقها الزائر لا تعود تلقائياً في هذه الزيارة.",
+          "value": true,
+          "selected": true
+        },
+        {
+          "id": "badge",
+          "type": "string",
+          "format": "text",
+          "label": "نص القطرة",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 12,
+          "value": {
+            "ar": "٢٥٪",
+            "en": "25%"
+          }
+        },
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "عرض القارورة",
+            "en": "Bottle offer"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "العنوان",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "قارورة ١٠٠ مل بسعر ٧٥ مل",
+            "en": "The 100 ml at the 75 ml price"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "اطلب ليالي العنبر هذا الأسبوع وخذ عيّنة ٢ مل مع العلبة.",
+            "en": "Order Amber Nights this week and take a 2 ml sample in the box."
+          }
+        },
+        {
+          "id": "gift",
+          "type": "string",
+          "format": "text",
+          "label": "سطر الهدية",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 60,
+          "value": {
+            "ar": "عيّنة ٢ مل هدية",
+            "en": "A 2 ml sample, on us"
+          }
+        },
+        {
+          "id": "image",
+          "type": "string",
+          "format": "image",
+          "label": "صورة القارورة",
+          "icon": "sicon-image",
+          "required": false,
+          "description": "المقاس المقترح 800×1000 بكسل، تُقص على شكل قطرة.",
+          "value": "https://images.pexels.com/photos/10688062/pexels-photo-10688062.jpeg?auto=compress&cs=tinysrgb&w=1200"
+        },
+        {
+          "id": "price",
+          "type": "string",
+          "format": "text",
+          "label": "السعر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 30,
+          "value": {
+            "ar": "٥٢٠ ر.س",
+            "en": "SAR 520"
+          }
+        },
+        {
+          "id": "old_price",
+          "type": "string",
+          "format": "text",
+          "label": "السعر قبل الخصم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 30,
+          "value": {
+            "ar": "٦٩٠ ر.س",
+            "en": "SAR 690"
+          }
+        },
+        {
+          "id": "button",
+          "type": "string",
+          "format": "text",
+          "label": "نص الزر",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "اطلب القارورة",
+            "en": "Order the bottle"
+          }
+        },
+        {
+          "id": "url",
+          "type": "string",
+          "format": "text",
+          "label": "رابط الزر",
+          "icon": "sicon-link",
+          "multilanguage": false,
+          "required": false,
+          "description": "في صفحة منتج يفتح الشراء السريع. في صفحة العروض يتبع رابط زر الصفحة، أو هذا الرابط إن وضعته.",
+          "minLength": 0,
+          "maxLength": 500,
+          "value": "#product"
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "e78fd01a-5aea-4572-bdcd-600cffa6ad3f",
+      "image": ""
+    },
+    {
       "title": "واجهة القارورة",
       "icon": "sicon-image",
       "name": "flacon-hero",
@@ -989,6 +1228,222 @@
         }
       ],
       "key": "26add859-830f-434d-8b79-c0fc655151c8",
+      "image": ""
+    },
+    {
+      "title": "قطرات الريل",
+      "icon": "sicon-play",
+      "name": "vial-reels",
+      "props": {
+        "min-height": "680px"
+      },
+      "fields": [
+        {
+          "id": "kicker",
+          "type": "string",
+          "format": "text",
+          "label": "السطر العلوي",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "من القارورة",
+            "en": "From the bottle"
+          }
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "format": "text",
+          "label": "عنوان القسم",
+          "icon": "sicon-format-text-alt",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 180,
+          "value": {
+            "ar": "شاهد الريل قبل ما تطلب",
+            "en": "Watch the reel before you order"
+          }
+        },
+        {
+          "id": "text",
+          "type": "string",
+          "format": "textarea",
+          "label": "النص",
+          "icon": "sicon-paragraph",
+          "multilanguage": true,
+          "required": false,
+          "description": null,
+          "minLength": 0,
+          "maxLength": 800,
+          "value": {
+            "ar": "اختر قطرة لتشاهد الرشة أو القارورة عن قرب.",
+            "en": "Pick a drop to watch the spray or the bottle up close."
+          }
+        },
+        {
+          "id": "clips",
+          "type": "collection",
+          "format": "collection",
+          "required": true,
+          "minLength": 1,
+          "maxLength": 6,
+          "item_label": "ريل",
+          "fields": [
+            {
+              "id": "clips.title",
+              "type": "string",
+              "format": "text",
+              "label": "العنوان",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 60,
+              "value": {
+                "ar": "رشة على المعصم",
+                "en": "A spray on the wrist"
+              }
+            },
+            {
+              "id": "clips.caption",
+              "type": "string",
+              "format": "text",
+              "label": "سطر صغير",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": true,
+              "required": false,
+              "description": null,
+              "minLength": 0,
+              "maxLength": 80,
+              "value": {
+                "ar": "ليالي العنبر",
+                "en": "Amber Nights"
+              }
+            },
+            {
+              "id": "clips.poster",
+              "type": "string",
+              "format": "image",
+              "label": "صورة الغلاف",
+              "icon": "sicon-image",
+              "required": false,
+              "description": "المقاس المقترح 720×960 بكسل، تُقص قطرة.",
+              "value": ""
+            },
+            {
+              "id": "clips.video",
+              "type": "string",
+              "format": "text",
+              "label": "رابط الفيديو",
+              "icon": "sicon-format-text-alt",
+              "multilanguage": false,
+              "required": false,
+              "description": "ملف mp4 مباشر.",
+              "minLength": 0,
+              "maxLength": 180,
+              "value": ""
+            }
+          ],
+          "value": [
+            {
+              "clips.title": {
+                "ar": "رشة على المعصم",
+                "en": "A spray on the wrist"
+              },
+              "clips.caption": {
+                "ar": "ليالي العنبر",
+                "en": "Amber Nights"
+              },
+              "clips.poster": "https://images.pexels.com/photos/10688062/pexels-photo-10688062.jpeg?auto=compress&cs=tinysrgb&w=1200",
+              "clips.video": "https://videos.pexels.com/video-files/6802240/6802240-sd_640_360_30fps.mp4"
+            },
+            {
+              "clips.title": {
+                "ar": "القارورة في اليد",
+                "en": "The bottle in hand"
+              },
+              "clips.caption": {
+                "ar": "زجاج ثقيل",
+                "en": "Heavy glass"
+              },
+              "clips.poster": "https://images.pexels.com/photos/4735929/pexels-photo-4735929.jpeg?auto=compress&cs=tinysrgb&w=1200",
+              "clips.video": "https://videos.pexels.com/video-files/10537262/10537262-sd_960_506_25fps.mp4"
+            },
+            {
+              "clips.title": {
+                "ar": "أثر العطر",
+                "en": "The trail"
+              },
+              "clips.caption": {
+                "ar": "قبل الخروج",
+                "en": "Before going out"
+              },
+              "clips.poster": "https://images.pexels.com/photos/35824747/pexels-photo-35824747.jpeg?auto=compress&cs=tinysrgb&w=900",
+              "clips.video": "https://videos.pexels.com/video-files/8447509/8447509-sd_960_506_25fps.mp4"
+            }
+          ]
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "format": "color",
+          "inputType": "color",
+          "label": "لون الخلفية",
+          "icon": "sicon-format-fill",
+          "required": false,
+          "description": null,
+          "value": ""
+        },
+        {
+          "id": "color_scheme",
+          "type": "items",
+          "format": "dropdown-list",
+          "source": "Manual",
+          "label": "وضع الألوان",
+          "icon": "sicon-list",
+          "required": false,
+          "description": "حسب رأس الصفحة يتبع زر الفاتح والداكن. الفاتح أو الداكن يثبت القسم ولا يتأثر بالزر.",
+          "options": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            },
+            {
+              "label": "فاتح دائماً",
+              "value": "light",
+              "key": "cb6f2a4d-039d-4756-9788-702d47a12994"
+            },
+            {
+              "label": "داكن دائماً",
+              "value": "dark",
+              "key": "5da99b6b-c0bd-467b-b093-37aa559d2b10"
+            }
+          ],
+          "selected": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ],
+          "value": [
+            {
+              "label": "حسب رأس الصفحة",
+              "value": "auto",
+              "key": "9d800af9-046b-4baf-986f-9e63b79970a7"
+            }
+          ]
+        }
+      ],
+      "key": "8f0a3959-6090-4faf-b0ab-3c8c99e368c6",
       "image": ""
     },
     {

@@ -319,6 +319,49 @@ const components = [
     }),
   },
   {
+    title: "قطرة العرض",
+    icon: "sicon-star",
+    name: "scent-veil",
+    props: { "min-height": "0" },
+    fields: [
+      sw("show", "إظهار نافذة العرض", true, "تظهر فوق الصفحة، والقطرة تبقى لإعادة فتحها."),
+      plain("delay", "بعد كم ثانية", "4", "رقم. صفر يعني فور فتح الصفحة."),
+      sw("once", "مرة واحدة في الزيارة", true, "إذا أغلقها الزائر لا تعود تلقائياً في هذه الزيارة."),
+      text("badge", "نص القطرة", L("٢٥٪", "25%"), { max: 12 }),
+      text("kicker", "السطر العلوي", L("عرض القارورة", "Bottle offer")),
+      text("title", "العنوان", L("قارورة ١٠٠ مل بسعر ٧٥ مل", "The 100 ml at the 75 ml price")),
+      area("text", "النص", L("اطلب ليالي العنبر هذا الأسبوع وخذ عيّنة ٢ مل مع العلبة.", "Order Amber Nights this week and take a 2 ml sample in the box.")),
+      text("gift", "سطر الهدية", L("عيّنة ٢ مل هدية", "A 2 ml sample, on us"), { max: 60 }),
+      image("image", "صورة القارورة", "المقاس المقترح 800×1000 بكسل، تُقص على شكل قطرة.", IMG.hero),
+      text("price", "السعر", L("٥٢٠ ر.س", "SAR 520"), { max: 30 }),
+      text("old_price", "السعر قبل الخصم", L("٦٩٠ ر.س", "SAR 690"), { max: 30 }),
+      text("button", "نص الزر", L("اطلب القارورة", "Order the bottle")),
+      url("url", "رابط الزر", "#product", buyHint),
+    ],
+  },
+  {
+    title: "قطرات الريل",
+    icon: "sicon-play",
+    name: "vial-reels",
+    props: { "min-height": "680px" },
+    fields: [
+      text("kicker", "السطر العلوي", L("من القارورة", "From the bottle")),
+      text("title", "عنوان القسم", L("شاهد الريل قبل ما تطلب", "Watch the reel before you order")),
+      area("text", "النص", L("اختر قطرة لتشاهد الرشة أو القارورة عن قرب.", "Pick a drop to watch the spray or the bottle up close.")),
+      collection("clips", "ريل", [
+        text("title", "العنوان", L("رشة على المعصم", "A spray on the wrist"), { max: 60 }),
+        text("caption", "سطر صغير", L("ليالي العنبر", "Amber Nights"), { max: 80 }),
+        image("poster", "صورة الغلاف", "المقاس المقترح 720×960 بكسل، تُقص قطرة."),
+        plain("video", "رابط الفيديو", "", "ملف mp4 مباشر."),
+      ], [
+        { title: L("رشة على المعصم", "A spray on the wrist"), caption: L("ليالي العنبر", "Amber Nights"), poster: IMG.hero, video: "https://videos.pexels.com/video-files/6802240/6802240-sd_640_360_30fps.mp4" },
+        { title: L("القارورة في اليد", "The bottle in hand"), caption: L("زجاج ثقيل", "Heavy glass"), poster: IMG.bottle2, video: "https://videos.pexels.com/video-files/10537262/10537262-sd_960_506_25fps.mp4" },
+        { title: L("أثر العطر", "The trail"), caption: L("قبل الخروج", "Before going out"), poster: IMG.amber, video: "https://videos.pexels.com/video-files/8447509/8447509-sd_960_506_25fps.mp4" },
+      ], 1, 6),
+      color("bg_color", "لون الخلفية"),
+    ],
+  },
+  {
     title: "فوتر العطر",
     icon: "sicon-store",
     name: "scent-footer",
@@ -340,8 +383,8 @@ const components = [
 
 const tail = ["scent-figures", "oil-houses", "bottle-partners", "scent-call", "scent-footer"];
 const templates = [
-  { name: "nadd", is_default: true, primary_color: "#6b3a7a", order: ["scent-bar", "flacon-hero", "note-pyramid", "sillage-meter", "scent-finder", "flacon-pick", "skin-notes", "decant-clock", "scent-faq", ...tail] },
-  { name: "athar", is_default: false, primary_color: "#b8893e", order: ["scent-bar", "flacon-pick", "note-pyramid", "decant-clock", "skin-notes", "scent-faq", ...tail] },
+  { name: "nadd", is_default: true, primary_color: "#6b3a7a", order: ["scent-bar", "scent-veil", "flacon-hero", "vial-reels", "note-pyramid", "sillage-meter", "scent-finder", "flacon-pick", "skin-notes", "decant-clock", "scent-faq", ...tail] },
+  { name: "athar", is_default: false, primary_color: "#b8893e", order: ["scent-bar", "scent-veil", "flacon-pick", "vial-reels", "note-pyramid", "decant-clock", "skin-notes", "scent-faq", ...tail] },
 ];
 
 writeBundle({
