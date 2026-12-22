@@ -4,8 +4,8 @@
         "en": "Perfume Collection"
     },
     "description": {
-        "ar": "صفحتا هبوط لمتاجر العطور. «ند» فاتحة تعرض القارورة وطبقات العطر واختبار الاختيار، و«أثر» داكنة تركز على الحجم والعرض والتجربة.",
-        "en": "Two landing pages for perfume stores. A light one showing the bottle, notes and a scent finder, and a dark one focused on size, offer and the trial."
+        "ar": "صفحتا هبوط لمتاجر العطور. النَّدّ تعرض القارورة وطبقات العطر وثباته واختبار اختيار العطر، وأثر تختصر الطريق إلى الحجم والعرض والآراء.",
+        "en": "Two landing pages for perfume stores. Nadd shows the bottle, its notes, lasting power and a scent finder. Athar goes straight to sizes, the offer and reviews."
     },
     "author": {
         "name": "Saji",
@@ -13,7 +13,7 @@
         "url": "https://saji-tech.com/"
     },
     "author_email": "sajispprt@gmail.com",
-    "support_url": "https://github.com/Ashaheen892/tw-perfume-landing",
+    "support_url": "https://saji-tech.com/",
     "repository": "https://github.com/Ashaheen892/tw-perfume-landing",
     "features": [
         "landing-page-templates"
