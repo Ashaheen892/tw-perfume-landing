@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, sw, image, when, url, line, num, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, sw, image, when, url, line, num, collection, buyHint, statsFields, brandsFields, partnersFields, contactFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(10688062, 1200),
@@ -18,24 +18,6 @@ const IMG = {
 };
 
 const components = [
-  {
-    title: "رأس العطر",
-    icon: "sicon-store",
-    name: "scent-bar",
-    props: { "min-height": "78px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 112×112 بكسل، مربعة، تُقص على شكل قطرة. صورة قارورة أو شعار PNG. تظهر بحجم ٢٨×٢٨ بكسل.",
-      bars: [
-        ["توصيل مجاني للطلبات فوق ٣٠٠ ر.س", "Free delivery on orders over SAR 300", "icon", "sicon-shipping-fast", "", "right"],
-        ["عيّنة ٢ مل مع كل قارورة", "A 2 ml sample with every bottle", "image", "", IMG.minimal.replace("w=900", "w=200"), "still"],
-        ["الدفع عند الاستلام داخل المملكة", "Cash on delivery across the Kingdom", "icon", "sicon-shield-check", "", "right"],
-      ],
-      brand: ["دار النَّدّ", "Dar Al Nadd"],
-      mark: ["عطور شرقية", "ORIENTAL PERFUMES"],
-      links: [[["الطبقات", "Notes"], "#notes"], [["اعرف عطرك", "Find yours"], "#finder"], [["القارورة", "The bottle"], "#product"], [["الأسئلة", "Questions"], "#faq"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط عارف رقعة للعناوين والمرعي للنص.",
-    }),
-  },
   {
     title: "واجهة القارورة",
     icon: "sicon-image",
@@ -361,37 +343,19 @@ const components = [
       color("bg_color", "لون الخلفية"),
     ],
   },
-  {
-    title: "فوتر العطر",
-    icon: "sicon-store",
-    name: "scent-footer",
-    props: { "min-height": "300px" },
-    fields: footerFields({
-      announce: ["توصيل مجاني فوق ٣٠٠ ر.س — عيّنة مع كل طلب", "Free delivery over SAR 300 — a sample with every order"],
-      brand: ["دار النَّدّ", "Dar Al Nadd"], mark: ["عطور شرقية", "ORIENTAL PERFUMES"],
-      about: ["دار عطور سعودية تركّب العطور الشرقية في الرياض منذ ٢٠١٦.", "A Saudi perfume house blending oriental scents in Riyadh since 2016."],
-      payBg: "#f8f3ea", payInk: "#1d1424", payAccent: "#b8893e",
-      col1Title: ["العطور", "Perfumes"],
-      col1: [[["ليالي العنبر", "Amber Nights"], "#product"], [["نسيم البرغموت", "Bergamot Breeze"], "#finder"], [["ورد الطائف", "Taif Rose"], "#finder"], [["العيّنات", "Samples"], "#product"]],
-      col2: [[["الأسئلة", "Questions"], "#faq"], [["الشحن والتوصيل", "Shipping"], "#faq"], [["الاستبدال", "Exchanges"], "#faq"], [["تواصل معنا", "Contact"], "#contact"]],
-      copyright: ["© ٢٠٢٦ دار النَّدّ. جميع الحقوق محفوظة.", "© 2026 Dar Al Nadd. All rights reserved."],
-      waMessage: ["مرحباً، أبي أسأل عن عطر", "Hello, I have a question about a scent"],
-      waBg: "#1d1424", waInk: "#f4ece0", topBg: "#b8893e", topInk: "#1d1424",
-    }),
-  },
 ];
 
-const tail = ["scent-figures", "oil-houses", "bottle-partners", "scent-call", "scent-footer"];
+const tail = ["scent-figures", "oil-houses", "bottle-partners", "scent-call"];
 const templates = [
-  { name: "nadd", is_default: true, primary_color: "#6b3a7a", order: ["scent-bar", "scent-veil", "flacon-hero", "vial-reels", "note-pyramid", "sillage-meter", "scent-finder", "flacon-pick", "skin-notes", "decant-clock", "scent-faq", ...tail] },
-  { name: "athar", is_default: false, primary_color: "#b8893e", order: ["scent-bar", "scent-veil", "flacon-pick", "vial-reels", "note-pyramid", "decant-clock", "skin-notes", "scent-faq", ...tail] },
+  { name: "nadd", is_default: true, primary_color: "#6b3a7a", order: ["scent-veil", "flacon-hero", "vial-reels", "note-pyramid", "sillage-meter", "scent-finder", "flacon-pick", "skin-notes", "decant-clock", "scent-faq", ...tail] },
+  { name: "athar", is_default: false, primary_color: "#b8893e", dark: true, order: ["flacon-hero", "flacon-pick", "note-pyramid", "vial-reels", "decant-clock", "skin-notes", "scent-faq", ...tail] },
 ];
 
 writeBundle({
   slug: "tw-perfume-landing",
   name: { ar: "مجموعة العطور", en: "Perfume Collection" },
   description: {
-    ar: "صفحتا هبوط لمتاجر العطور. النَّدّ تعرض القارورة وطبقات العطر وثباته واختبار اختيار العطر، وأثر تختصر الطريق إلى الحجم والعرض والآراء.",
-    en: "Two landing pages for perfume stores. Nadd shows the bottle, its notes, lasting power and a scent finder. Athar goes straight to sizes, the offer and reviews.",
+    ar: "صفحتا هبوط لمتاجر العطور. «ند» فاتحة تعرض القارورة وطبقات العطر واختبار الاختيار، و«أثر» داكنة تركز على الحجم والعرض والتجربة.",
+    en: "Two landing pages for perfume stores. A light one showing the bottle, notes and a scent finder, and a dark one focused on size, offer and the trial.",
   },
 }, components, templates);
